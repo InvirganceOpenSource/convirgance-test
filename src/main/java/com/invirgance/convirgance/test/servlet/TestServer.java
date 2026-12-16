@@ -23,9 +23,6 @@
  */
 package com.invirgance.convirgance.test.servlet;
 
-import com.invirgance.convirgance.test.servlet.TestHttpServletRequest;
-import com.invirgance.convirgance.test.servlet.TestHttpServletResponse;
-import com.invirgance.convirgance.test.servlet.TestServletContext;
 import java.io.File;
 
 /**
